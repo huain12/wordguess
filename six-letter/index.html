@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six Letter Word Game – Hard Word Puzzle Online | WordGuess Arena</title>
+<meta name="description" content="Guess the six-letter word in seven attempts. A tougher English vocabulary challenge with a separate six-letter dictionary, free to play.">
+<link rel="canonical" href="https://huain12.github.io/wordguess/six-letter/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Six Letter Word Game – Hard Word Puzzle Online | WordGuess Arena">
+<meta property="og:description" content="Guess the six-letter word in seven attempts. A tougher English vocabulary challenge with a separate six-letter dictionary, free to play.">
+<meta property="og:url" content="https://huain12.github.io/wordguess/six-letter/">
+<meta property="og:image" content="https://huain12.github.io/wordguess/assets/images/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Six Letter Word Game – Hard Word Puzzle Online | WordGuess Arena">
+<meta name="twitter:description" content="Guess the six-letter word in seven attempts. A tougher English vocabulary challenge with a separate six-letter dictionary, free to play.">
+<meta name="twitter:image" content="https://huain12.github.io/wordguess/assets/images/og.svg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "WordGuess Arena", "url": "https://huain12.github.io/wordguess/"}, {"@context": "https://schema.org", "@type": "VideoGame", "name": "Six Letter Word Challenge", "url": "https://huain12.github.io/wordguess/six-letter/", "description": "Guess the six-letter word in seven attempts. A tougher English vocabulary challenge with a separate six-letter dictionary, free to play.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/wordguess/"}, {"@type": "ListItem", "position": 2, "name": "Six Letter Word Challenge", "item": "https://huain12.github.io/wordguess/six-letter/"}]}]</script>
+</head>
+<body data-mode="six" data-base="../">
+<header class="site"><div class="header-in">
+<a class="logo" href="../"><svg viewBox="0 0 64 64" role="img" aria-label="WordGuess Arena logo"><rect x="2" y="2" width="28" height="28" rx="7" fill="#8b5cf6"/><rect x="34" y="2" width="28" height="28" rx="7" fill="#22d3ee"/><rect x="2" y="34" width="28" height="28" rx="7" fill="#0891b2"/><rect x="34" y="34" width="28" height="28" rx="7" fill="#2a3160"/><text x="16" y="23" font-size="17" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">W</text><text x="48" y="23" font-size="17" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">G</text><text x="16" y="55" font-size="17" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">A</text><text x="48" y="55" font-size="17" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">?</text></svg><span>WordGuess <span class="grad">Arena</span></span></a>
+<button id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
+<nav class="main" id="mainNav" aria-label="Main navigation">
+<a href="../">Home</a><a href="../daily/">Play Daily</a><a href="../how-to-play/">How to Play</a>
+<button type="button" data-open-dialog="statsDialog">Statistics</button>
+<button type="button" data-open-dialog="settingsDialog">Settings</button>
+<button type="button" id="themeToggle">☀️ Light</button>
+</nav></div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> › Six Letter Word Challenge</nav>
+<section class="hero"><h1>Six Letter Word Challenge</h1><p>Six letters means many more possibilities, so you get seven attempts. A real test of your English vocabulary.</p></section>
+<div class="ad-slot" data-ad="header" aria-label="Advertisement"></div>
+<div class="layout with-sidebar"><div><section class="card game-area" aria-label="Six Letter Word Challenge game">
+<p id="gameMessage" role="status">Loading…</p>
+<div id="board"></div>
+<div id="keyboard" aria-label="On-screen keyboard"></div>
+<div class="controls">
+<button type="button" class="btn secondary" id="newGame">New game</button>
+<button type="button" class="btn secondary" id="shareResult">Share result</button>
+<button type="button" class="btn secondary" data-open-dialog="statsDialog">Statistics</button>
+<button type="button" class="btn" id="retryLoad" style="display:none">Retry loading dictionary</button>
+
+</div></section></div><aside><div class="ad-slot" data-ad="sidebar" aria-label="Advertisement"></div></aside></div>
+<div class="ad-slot" data-ad="belowBoard" aria-label="Advertisement"></div>
+<section class="card"><h2>How to play</h2>
+<p>Guess the hidden 6-letter English word in 7 attempts. Type with your keyboard or tap the on-screen keys, then press Enter.</p>
+<ul>
+<li><strong>Purple tile</strong> — right letter, right position.</li>
+<li><strong>Blue tile</strong> — right letter, wrong position.</li>
+<li><strong>Dark tile</strong> — letter is not in the word.</li>
+</ul>
+<p>Repeated letters are handled fairly: a letter is only coloured as many times as it actually appears in the answer, with exact matches counted first.</p>
+
+<h2>Example</h2>
+<p>If the answer is <strong>ARENA</strong> and you guess <strong>CRANE</strong>, R and N are already in the right positions (purple), A and E are in the word but in different positions (blue), and C is not in the word (dark).</p>
+<h2>Strategy tips</h2>
+<ul>
+<li>Open with a word rich in common vowels (A, E, I, O) and frequent consonants (R, S, T, N, L).</li>
+<li>Use your second guess to test new letters instead of rearranging too early.</li>
+<li>Watch repeated letters — a dark tile can still mean the letter appears once elsewhere.</li>
+<li>Keep a mental list of letters already ruled out; the keyboard colours help you.</li>
+</ul></section>
+<div class="ad-slot" data-ad="belowInstructions" aria-label="Advertisement"></div>
+<section class="card"><h2>More word games</h2><div class="mode-grid"><div class="mode-card"><h3>Daily Word Guessing Challenge</h3><p>Play today's free daily word guessing challenge.</p><a class="btn" href="../daily/">Play</a></div><div class="mode-card"><h3>Unlimited Word Guessing Game</h3><p>Unlimited five-letter word guessing puzzles, free in your browser.</p><a class="btn" href="../unlimited/">Play</a></div><div class="mode-card"><h3>Four Letter Word Challenge</h3><p>Guess the four-letter word in six attempts.</p><a class="btn" href="../four-letter/">Play</a></div><div class="mode-card"><h3>Six Letter Word Challenge</h3><p>Guess the six-letter word in seven attempts.</p><a class="btn" href="../six-letter/">Play</a></div><div class="mode-card"><h3>Hard Mode Word Game</h3><p>Hard mode word guessing: every revealed letter must be reused in your next guess.</p><a class="btn" href="../hard-mode/">Play</a></div><div class="mode-card"><h3>Timed Word Challenge</h3><p>Race the clock: guess the five-letter word before the 60-second timer runs out.</p><a class="btn" href="../timed/">Play</a></div></div></section>
+<div class="ad-slot" data-ad="footer" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap">
+<nav aria-label="Footer">
+<a href="../daily/">Daily</a><a href="../unlimited/">Unlimited</a><a href="../four-letter/">Four Letter</a>
+<a href="../six-letter/">Six Letter</a><a href="../hard-mode/">Hard Mode</a><a href="../timed/">Timed</a>
+<a href="../word-list/">Word List</a><a href="../faq/">FAQ</a><a href="../about/">About</a>
+<a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a>
+</nav>
+<p style="text-align:center">WordGuess Arena — a free online word guessing game. Original game, not affiliated with The New York Times.</p>
+</div></footer>
+<dialog id="statsDialog" aria-labelledby="statsTitle">
+<h2 id="statsTitle">Your Statistics</h2><div id="statsBody"></div>
+<div class="controls"><button type="button" class="btn secondary" id="shareGame">Share game</button>
+<button type="button" class="btn dialog-close">Close</button></div></dialog>
+<dialog id="settingsDialog" aria-labelledby="settingsTitle">
+<h2 id="settingsTitle">Settings</h2>
+<p>Theme is saved on this device. Statistics and game progress are stored only in your browser (LocalStorage) — no account, no tracking by us.</p>
+<div class="controls"><button type="button" class="btn secondary" id="resetStats">Reset statistics</button>
+<button type="button" class="btn dialog-close">Close</button></div></dialog>
+<dialog id="resultDialog" aria-labelledby="resultTitle">
+<h2 id="resultTitle">Result</h2><p id="resultBody"></p>
+<div class="controls"><button type="button" class="btn" id="shareResult">Share result</button>
+<button type="button" class="btn secondary" id="playAgain">Play again</button>
+<button type="button" class="btn secondary dialog-close">Close</button></div></dialog>
+<script src="../assets/js/ad-config.js"></script>
+<script src="../assets/js/game.js"></script>
+<script src="../assets/js/app.js"></script>
+</body></html>

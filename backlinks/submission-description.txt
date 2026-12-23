@@ -1,0 +1,3 @@
+Short: WordGuess Arena is a free online word guessing game with a daily challenge, unlimited practice, 4/6 letter modes, hard mode and a 60-second timed mode. No sign-up, mobile friendly.
+Long: Guess the hidden English word in six attempts with purple/blue tile feedback. Play the shared daily puzzle, practise unlimited five-letter words, try shorter four-letter or tougher six-letter challenges, enforce hard-mode rules, or race a 60-second timer. Statistics and streaks are saved locally in your browser.
+Anchor texts: WordGuess Arena | Free online word guessing game | Daily word puzzle | Unlimited word game | Five letter word challenge
