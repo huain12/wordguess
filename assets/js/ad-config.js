@@ -1,18 +1,8 @@
-/* WordGuess Arena - Adsterra configuration (Adsterra ONLY, no Monetag).
-   Paste approved Adsterra codes into the placements below and set
-   enabled: true. See ADSTERRA-SETUP.md in the repository root.
-   Ads are kept away from the keyboard and game buttons and are
-   always labelled "Advertisement". */
-window.WG_ADS = {
-  enabled: false,
-  placements: {
-    header: '',          // e.g. 728x90 / 320x50 responsive banner
-    belowBoard: '',      // e.g. 300x250 below the game board
-    belowInstructions: '', // e.g. 300x250 / 468x60 below instructions
-    sidebar: '',         // desktop sidebar, e.g. 160x600 / 300x600
-    footer: ''           // e.g. 320x50 / 468x60 above footer
-    // Social Bar: only enable after owner approval; paste its code in
-    // socialBar and it will load once per page.
-    , socialBar: ''
-  }
-};
+/* WordGuess Arena - Adsterra ONLY (banner + Social Bar, adult OFF units). Placements labelled Advertisement, away from keyboard. */
+window.WG_ADS={enabled:true,placements:{
+header:`<script type="text/javascript">atOptions={'key':'6755d3ffc65410494851128eed08e20b','format':'iframe','height':90,'width':728,'params':{}};<\/script><script type="text/javascript" src="https://bauval.org/22/6755d3ffc65410494851128eed08e20b.js"><\/script>`,
+belowBoard:`<script type="text/javascript">atOptions={'key':'d90710f9bdbdefa067ce5533aef09953','format':'iframe','height':50,'width':320,'params':{}};<\/script><script type="text/javascript" src="https://bauval.org/22/d90710f9bdbdefa067ce5533aef09953.js"><\/script>`,
+belowInstructions:`<script type="text/javascript">atOptions={'key':'be7ffe4332e1e87ba5976d1004d75a06','format':'iframe','height':250,'width':300,'params':{}};<\/script><script type="text/javascript" src="https://bauval.org/22/be7ffe4332e1e87ba5976d1004d75a06.js"><\/script>`,
+sidebar:`<script type="text/javascript">atOptions={'key':'be7ffe4332e1e87ba5976d1004d75a06','format':'iframe','height':250,'width':300,'params':{}};<\/script><script type="text/javascript" src="https://bauval.org/22/be7ffe4332e1e87ba5976d1004d75a06.js"><\/script>`,
+footer:`<script type="text/javascript">atOptions={'key':'d90710f9bdbdefa067ce5533aef09953','format':'iframe','height':50,'width':320,'params':{}};<\/script><script type="text/javascript" src="https://bauval.org/22/d90710f9bdbdefa067ce5533aef09953.js"><\/script>`
+,socialBar:`<script src="https://bauval.org/14/88e8881042755d8248bdf68f71172ccb.js"><\/script>`}};
